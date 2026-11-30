@@ -24,18 +24,30 @@
   <p>Each project below is described for a general audience. <span class="todo">Copy this block for every project in your portfolio.</span></p>
 
   <section id="project-1" class="card">
-    <h2 style="margin-top:0">Project 1: <span class="todo">Title</span></h2>
-    <p><strong>Course / context:</strong> <span class="todo">class, internship, iConsult, or personal project</span></p>
-    <h3>The problem</h3>
-    <p><span class="todo">What question or need did this project address, and why does it matter?</span></p>
-    <h3>What I did</h3>
-    <p><span class="todo">Data used, methods, tools. Explain any technical term in plain words.</span></p>
-    <h3>What I found / built</h3>
-    <p><span class="todo">Results, with a chart or screenshot if you have one.</span></p>
-    <h3>What I learned</h3>
-    <p><span class="todo">Skills gained and which learning outcomes this supports.</span></p>
-    <p><a href="https://github.com/YOUR-USERNAME/YOUR-REPO">View the code on GitHub</a></p>
-  </section>
+  <h2 style="margin-top:0">Project 1: Optimizing the Sacrifice Bunt in Major League Baseball</h2>
+  <p><strong>Course / context:</strong> Undergraduate senior thesis, B.S. in Sport Analytics, Syracuse University (individual project)</p>
+
+  <h3>The problem</h3>
+  <p>In baseball, a sacrifice bunt deliberately gives up an out to move a runner closer to scoring. Coaches have debated for decades whether it actually helps a team win. This project asked: <em>given the game situation and the quality of the player at bat, when is bunting the best choice?</em> The answer matters because a single in-game decision can swing the outcome of a game, and coaches deserve evidence rather than gut feeling.</p>
+
+  <h3>What I did</h3>
+  <p>I used R, a programming language for data analysis, to pull pitch-by-pitch data from Baseball Savant, MLB's public tracking database, and saved it as files I could reuse throughout the project. I then cleaned the data and built several predictive models. A predictive model is a program that learns patterns from past data to estimate what will happen next. My models estimated:</p>
+  <ul>
+    <li>a team's chance of winning at any point in a game,</li>
+    <li>what happens when a player attempts a bunt, and</li>
+    <li>what happens on each pitch when a batter swings away, based on how good the batter is.</li>
+  </ul>
+  <p>I combined these models to calculate how each choice, bunting or swinging away, changes a team's chance of winning in a given situation, and then compared the two to find the better strategy.</p>
+
+  <h3>What I found / built</h3>
+  <p>Bunting is only worthwhile in a narrow set of situations: late in the game, when the team is tied or trailing by one or two runs, with multiple runners on base, no outs, and early in the count. The right choice also depends on the player. Stronger hitters should bunt less often, while stronger bunters should bunt more often. These findings can be handed directly to coaches to guide in-game decisions.</p>
+  <p><span class="todo">Add a chart or screenshot here, such as win probability change by game scenario.</span></p>
+
+  <h3>What I learned</h3>
+  <p>This project took me through the full data science process, from collecting data to delivering a recommendation. Because teams could act on these results, I tested the models for bias so they wouldn't unfairly favor or penalize certain types of players, and I presented the findings in plain language and visuals that a coach with no data science background could use. This project demonstrates all six program learning outcomes: collecting and storing data, creating actionable insight, applying visualization and predictive models, programming in R, communicating to non-technical audiences, and applying ethics in modeling.</p>
+
+  <p><a href="https://github.com/YOUR-USERNAME/YOUR-REPO">View the code on GitHub</a></p>
+</section>
 
   <section id="project-2" class="card">
     <h2 style="margin-top:0">Project 2: <span class="todo">Title</span></h2>
