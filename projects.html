@@ -41,7 +41,12 @@
 
   <h3>What I found / built</h3>
   <p>Bunting is only worthwhile in a narrow set of situations: late in the game, when the team is tied or trailing by one or two runs, with multiple runners on base, no outs, and early in the count. The right choice also depends on the player. Stronger hitters should bunt less often, while stronger bunters should bunt more often. These findings can be handed directly to coaches to guide in-game decisions.</p>
-  <p><span class="todo">Add a chart or screenshot here, such as win probability change by game scenario.</span></p>
+  <p><figure>
+  <img src="outs_v_score_diff_heatmap.png" alt="Heatmap titled 'When Should You Bunt?' showing the change in win probability from bunting, by number of outs and score difference, with runners on first and second in the 8th inning. Bunting helps only with no outs, and helps most when trailing by one run." style="max-width:100%; height:auto; border-radius:8px;">
+  <figcaption>
+    This chart shows how much a bunt changes a team's chance of winning (win probability) in one situation: runners on first and second base, one strike, in the 8th inning. Green squares mean bunting helps, and red squares mean it hurts. Bunting only helps with no outs, and it helps most (about +1.8%) when the team is trailing by one run. With one or two outs, it never helps.
+  </figcaption>
+</figure></p>
 
   <h3>What I learned</h3>
   <p>This project took me through the full data science process, from collecting data to delivering a recommendation. Because teams could act on these results, I tested the models for bias so they wouldn't unfairly favor or penalize certain types of players, and I presented the findings in plain language and visuals that a coach with no data science background could use. This project demonstrates all six program learning outcomes: collecting and storing data, creating actionable insight, applying visualization and predictive models, programming in R, communicating to non-technical audiences, and applying ethics in modeling.</p>
