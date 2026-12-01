@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blog | YOUR NAME ePortfolio</title>
+  <title>Blog | Austin Ambler ePortfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <span class="site-title">YOUR NAME</span>
+    <span class="site-title">Austin Ambler</span>
     <nav>
       <a href="index.html">Overview</a>
       <a href="projects.html">Projects</a>
@@ -21,37 +21,84 @@
 
 <main class="wrap">
   <h1>Reflecting on My Time in the Program</h1>
-  <p><em>About 3,000 words. <span class="todo">Delete the guidance notes as you write each section.</span></em></p>
+
+  <p>When I started my Master's in Applied Data Science at Syracuse University, I was coming straight from a Bachelor's in Sport Analytics, so I already knew I loved using data to answer questions about sports. What I did not know was how far this program would stretch that interest. Over the course of the program, I built models that decide when a baseball team should bunt, predicted which football players would be picked in the first round of the NFL Draft, forecast what kind of play an NFL offense was about to call, and helped my team win an analytics competition in Dallas. This post looks back on all of it: what I expected, what I actually learned, the projects that shaped me, and what I would tell someone thinking about taking the same path. I have written it for readers who are not data scientists, so I explain the technical ideas in plain terms as we go.</p>
 
   <h2>What I Expected to Learn</h2>
-  <p><span class="todo">Why you applied, and what you hoped to get out of it.</span></p>
+
+  <p>I came into the program expecting an extension of my Bachelor's degree. In undergrad, I learned how to work with sports data, build basic models, and communicate results to people who care about the games more than the math. I wanted to take that foundation and go further, especially into more advanced modeling. Neural networks were at the top of my list. A neural network is a type of model loosely inspired by the brain: it passes information through layers of connected "neurons" and gradually learns to spot patterns that simpler methods miss. Neural networks are behind much of the technology people now use every day, from voice assistants to the chatbots that have made headlines, and I wanted to understand how they really work rather than treat them as a black box.</p>
+
+  <p>I also expected to become more flexible. My undergraduate work was almost entirely about sports, and I wanted to learn techniques that would carry over to any industry, whether that meant business, healthcare, or something else entirely. <span class="todo">Add one or two sentences on why you chose this program and Syracuse specifically.</span></p>
+
+  <p>Looking back, my expectations were both right and incomplete. The program did take my skills further, and I did go deeper into modeling. But it also changed how I think about the whole process of working with data, from the first question to the final recommendation, in ways I did not see coming. <span class="todo">Confirm which course introduced neural networks, and add a sentence on how well that matched what you hoped for.</span></p>
 
   <h2>What I Actually Learned</h2>
-  <p><span class="todo">Walk through each learning outcome and how you achieved it.</span></p>
 
-  <h3>Outcome 1</h3>
-  <p><span class="todo">...</span></p>
-  <h3>Outcome 2</h3>
-  <p><span class="todo">...</span></p>
-  <h3>Outcome 3</h3>
-  <p><span class="todo">...</span></p>
+  <p>The program is organized around six learning outcomes. Rather than treat them as a checklist, I think of them as the six things a working data scientist has to be able to do. Here is how I built each one, with the projects that proved it to me.</p>
+
+  <h3>1. Collecting, storing, and accessing data</h3>
+
+  <p>Every data project starts with a simple question: where does the data come from, and how do I get it into a usable form? I learned that this step is rarely glamorous and almost always harder than expected. In my senior thesis on the sacrifice bunt, I used R to pull pitch-by-pitch data from Baseball Savant, Major League Baseball's public tracking database, and saved it as files I could reload at any time instead of downloading it again. For my NFL play prediction project, I used R to gather play-by-play data from nflverse and charting data from FTN, then combined the two into one clean dataset my teammates could model. In the Shrine Bowl competition, we were handed a very large set of player tracking data, so we had to think carefully about how to store it and keep it easy to access for every stage of the project. Each of these taught me that good data work is about planning ahead: choosing the right tools, keeping things organized, and making sure the data can be found and reused later.</p>
+
+  <h3>2. Creating actionable insight</h3>
+
+  <p>Having data is not the same as having an answer. An "actionable insight" is a finding that someone can actually use to make a decision. The program taught me to follow the entire data science life cycle: ask a clear question, collect and clean the data, explore it, build a model, and then turn the results into a recommendation. My bunting project is a good example. The final result was not a table of probabilities. It was a clear piece of advice for coaches: bunting only pays off late in the game, when the team is tied or trailing by one or two runs, with multiple runners on base, no outs, and early in the count. In the NFL draft project, the insight was a ranked list that told a business which player jerseys to stock. Learning to end every project with "so what should someone do?" is probably the most valuable habit I picked up.</p>
+
+  <h3>3. Applying visualization and predictive models</h3>
+
+  <p>A predictive model is a program that learns patterns from past examples and uses them to estimate what will happen next. The program showed me many different ways to build them and to forecast. In the draft project, my team used Bayesian regression, a method that produces a range of likely outcomes instead of a single guess, and we ran 4,000 simulations to estimate each player's chance of being picked in the first round. In my play prediction project, we built models to predict whether an offense would run, pass, or call a run-pass option. In the Shrine Bowl competition, I built the models that tested whether a new Route Performance Score could predict how much a player would play as a rookie. Just as important, I learned that a model nobody can understand is not much use. In my bunting project, a heatmap showing when bunting helps and hurts communicated the result far better than a page of numbers could. I also learned to build visuals in R, Python, and Tableau, which gave me options for different audiences.</p>
+
+  <h3>4. Using programming languages such as R and Python</h3>
+
+  <p>I arrived with a solid base in R, and the program added Python, along with tools like Apache Spark for handling larger datasets. Today I switch between the two based on the job. My bunting thesis was entirely in R. The draft project used Python and Spark. For the play prediction project, we used R to collect and prepare the data and Python to explore it, build the models, and create an app. The Shrine Bowl project used both. What I took away is that the language matters less than the thinking behind it. Once you understand the process of cleaning data, building a model, and checking it, you can carry that process from one tool to another.</p>
+
+  <h3>5. Communicating insights to broad audiences</h3>
+
+  <p>This was the outcome that grew the most for me. Nearly every project in the program ended with someone who was not a data scientist asking, "What does this mean for me?" In the Shrine Bowl competition, my team traveled to Dallas to present our findings to industry judges, some technical and some not. We had to explain a Route Performance Score and the finding that separation, or how much space a receiver creates from a defender, mattered more than speed or route efficiency, and we had to do it clearly enough that anyone in the room could follow. Our team was named the winner. The draft project also gave me practice, because the people we were helping were business owners deciding what to stock, not statisticians. I learned to lead with the answer, use plain language, and let the visuals carry the explanation.</p>
+
+  <h3>6. Applying ethics</h3>
+
+  <p>Models can affect real people, and the program made sure I took that seriously. In my bunting thesis, I knew that if a team ever used my recommendations, they could influence which players get opportunities, so I checked that my models were not biased. In the draft project, we were careful about how much to rely on mock drafts, which are other people's opinions, so that a player would not be ranked low simply because experts overlooked him. We balanced them with college statistics and NFL Combine results so that relevant information was not left out in a way that would unfairly hurt a player's chances. In the Shrine Bowl project, we also checked our model for bias. I now treat fairness and transparency as part of building a model, not an afterthought.</p>
 
   <h2>Three Projects That Shaped Me</h2>
-  <p><span class="todo">Briefly describe three projects and how each contributed to your education.</span></p>
+
+  <p>The full details of each project are on the Projects page. Here is how three of them contributed to my education.</p>
+
+  <h3>Predicting First-Round NFL Draft Picks (IST 718 Big Data Analytics)</h3>
+
+  <p>For this group project, a business wanted to know which player jerseys to sell outside the 2026 NFL Draft venue. Using Python and Apache Spark, my team built separate Bayesian models for quarterbacks, running backs, and wide receivers using college statistics, NFL Combine results, and mock drafts. My teammates collected the data, and I spent my time running and tuning the models to make the predictions as accurate as possible. This project taught me how to work on a team with divided roles, how to tune a model patiently, and how to turn a statistical output, a probability, into something a business owner can act on.</p>
+
+  <h3>NFL Play Prediction: Probabilities of Pass, Run, or RPO (IST 707 Applied Machine Learning)</h3>
+
+  <p>In this group project, we used only information available before the snap to predict whether an offense would run, pass, or call a run-pass option. My role was data collection and preparation in R, which meant combining nflverse and FTN data and getting it into shape so my teammates could model it. This project taught me how much of a model's quality depends on the work done before any modeling begins. It also showed me that football has patterns that data can find, such as the strong signal in whether the quarterback lines up in shotgun, and the very strong habits of individual teams and coaches.</p>
+
+  <h3>Route Performance Score: East-West Shrine Bowl x Sumer Sports Analytics Competition</h3>
+
+  <p>This was the most demanding and rewarding project I did. Our team analyzed tracking data from previous years' Shrine Bowl practices to build a Route Performance Score and test whether it could predict rookie-year playing time in the NFL. I was responsible for modeling the features that predict that playing time. We found that separation was the most important predictor, ahead of path efficiency and maximum speed. Presenting the results in Dallas, and being named the winners, showed me that all the skills in the program, from storing data to modeling to communication, have to work together to produce something people care about.</p>
+
+  <p>My senior thesis on the sacrifice bunt, which I completed during my undergraduate degree, was also part of my foundation. It was the first project where I carried an analysis from start to finish on my own, and it set the standard I tried to meet in every project that followed.</p>
 
   <h2>Beyond the Classroom</h2>
-  <p><span class="todo">Internship, iConsult, or outside projects, and what they added.</span></p>
 
-  <h2>My Favorite Class</h2>
-  <p><span class="todo">Which class and why.</span></p>
+  <p>The learning did not stop at the classroom door. The Shrine Bowl competition was the clearest example of that, because it required me to work against a deadline, on a real dataset, in front of industry professionals. I also completed an internship with CSMG. <span class="todo">Describe your CSMG internship here: what the company does, what you worked on, which tools you used, and one specific thing you learned. Aim for 150-200 words and connect it to at least one learning outcome.</span></p>
 
-  <h2>Best Part and Biggest Surprises</h2>
-  <p><span class="todo">...</span></p>
+  <h2>My Favorite Classes</h2>
+
+  <p>My favorite class was IST 688, Building Human-Centered AI Applications. In this course, we built chatbots powered by large language models, the technology behind tools like Claude and ChatGPT, and we wrapped them in simple web apps using Streamlit, a tool for turning code into an interactive website. One of the bots I built was a grocery assistant that helps people plan recipes and stay within a budget. It was my favorite for two reasons. First, I got to build something a real person could use, not just analyze a dataset. Second, the course focused on the human side of AI: designing a tool that is helpful and easy to use, not just technically impressive. <span class="todo">Add one specific memory from this class, such as a problem you had to solve or a feature you were proud of.</span></p>
+
+  <p>A close second was SCM 651, Business Analytics. It gave me basic information about every main data science topic and showed how a complete project fits together, from a business question to an answer. That overview made everything else in the program easier to place. When I later took more specialized courses, I could see where each technique fit in the larger process. It is the class I would recommend to anyone who wants to understand how the pieces connect before diving into the details. <span class="todo">Add one specific thing you remember from SCM 651.</span></p>
+
+  <h2>The Best Part of the Program and Biggest Surprises</h2>
+
+  <p>The best part of the program was the projects. The curriculum does an excellent job of teaching the full stages of the data science process, and it does so with substance. We learned the statistical foundations, including the math behind many of the methods, so I understand why a model works and not just how to run it. We learned to visualize data in R, Python, and Tableau. We learned to forecast with predictive models in a variety of ways. And we learned how to incorporate AI into our methods. Almost every class ended with a final project where we got to show what we had learned, and as a result I now have a collection of projects I can talk about in interviews. Each one is a concrete story: here was the problem, here is what I did, and here is what I found.</p>
+
+  <p>The biggest surprise was how accessible it has become to use AI to help build AI. Before the program, I thought of large language models as something only large companies could create. In IST 688, I learned that I could use AI tools to help me build my own LLM-powered applications, and that a working bot is within reach of a student with a laptop. That changed how I see my own abilities and the field. <span class="todo">Add one more surprise if you have one, such as how much of the work was data preparation, how much teamwork mattered, or how quickly the tools changed.</span></p>
 
   <h2>Looking Ahead</h2>
-  <p><span class="todo">Optional closing thoughts.</span></p>
+
+  <p>I started this program as a sports analytics graduate who wanted to go deeper. I am finishing it as someone who can take a question, find and prepare the data, build and check a model, and explain the result to anyone, in sports or in any other field. I am grateful for the professors and teammates who made that possible, and for the chance to test my skills in a real competition. Most of all, I am excited to keep building. <span class="todo">Optional: add one sentence about what you want to do next, such as the kind of role or industry you are aiming for.</span></p>
 </main>
 
-<footer><div class="wrap">&copy; 2026 YOUR NAME</div></footer>
+<footer><div class="wrap">&copy; 2026 Austin Ambler</div></footer>
 </body>
 </html>
