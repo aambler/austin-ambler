@@ -3,13 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Video | YOUR NAME ePortfolio</title>
+  <title>Video | Austin Ambler ePortfolio</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .watch-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .watch-btn:hover { opacity: 0.9; }
+  </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <span class="site-title">YOUR NAME</span>
+    <span class="site-title">Austin Ambler</span>
     <nav>
       <a href="index.html">Overview</a>
       <a href="projects.html">Projects</a>
@@ -21,21 +33,23 @@
 
 <main class="wrap">
   <h1>Video Presentation</h1>
-  <p>A 1-2 minute summary of my thoughts on the program and what I learned.</p>
+  <p>A 1-2 minute summary of my overall thoughts on the program and what I learned.</p>
 
-  <!-- Replace VIDEO_ID with your YouTube video ID (the part after v= in the URL).
-       An "Unlisted" YouTube video works fine. -->
+  <!--
+    OPTIONAL EMBEDDED PLAYER
+    In Kaltura: open the video, click Share, then Embed, and copy the code.
+    Paste the <iframe ...></iframe> between the lines below, and delete any
+    fixed width="..." and height="..." attributes so it fills the box.
+  -->
   <div class="video">
-    <iframe
-      src="https://www.youtube.com/embed/VIDEO_ID"
-      title="ePortfolio video presentation"
-      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen></iframe>
+    <!-- paste Kaltura <iframe> here -->
   </div>
 
-  <p style="margin-top:20px"><span class="todo">Optional: add a short text summary or transcript below the video.</span></p>
+  <p style="margin-top:20px">
+    <a class="watch-btn" href="https://video.syr.edu/media/t/1_d2i3b0g4" target="_blank" rel="noopener noreferrer">Watch the video</a>
+  </p>
 </main>
 
-<footer><div class="wrap">&copy; 2026 YOUR NAME</div></footer>
+<footer><div class="wrap">&copy; 2026 Austin Ambler</div></footer>
 </body>
 </html>
